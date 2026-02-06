@@ -18,6 +18,7 @@ Here something you dont need read:
 - 👌  Quase concentrado, nunca motivado, talvez experiente, tentando continuar mas nunca desistindo.
 - 💵 Se você me fizer um pix de 10, eu te faço um de 5 logo em seguida
 - #GATOS
+- Fun fact: sla meu braço desloca 
   
   ## Se você estiver caído, se levante, é mais provável você ficar de pé do que você cair denovo! ##
 
