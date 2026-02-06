@@ -1,4 +1,5 @@
-![MeowGIF](https://github.com/user-attachments/assets/fce9f34d-0a43-4ed6-bb3a-523482536333)______________________________________________________________________________________________________________________________________________________
+![MeowGIF](https://github.com/user-attachments/assets/fce9f34d-0a43-4ed6-bb3a-523482536333)
+____________________________________________________________________________________________________________________________________________________
 # Eyes on Me 👋
 ## A mente vazia guia o corpo de uma pessoa cheia
 
@@ -14,11 +15,10 @@ Here something you dont need read:
 - ❤️ Fazer o que gosta por amor e fazer por necessidade são duas coisas BEM diferentes
 - 🎶 Trabalho sem música não existe!
 - 👌  Quase concentrado, nunca motivado, talvez experiente, tentando continuar mas nunca desistindo.
-
-[MeowGIF](https://github.com/user-attachments/assets/fce9f34d-0a43-4ed6-bb3a-523482536333)
-
-
+- 💵 Se você me fizer um pix de 10, eu te faço um de 5 logo em seguida
 - #GATOS
+  
+  ## Se você estiver caído, não se levante, é mais provável você cair denovo do que ficar de pé! ##
 
 
-______________________________________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________________________________________
