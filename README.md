@@ -6,6 +6,7 @@ ________________________________________________________________________________
 
 **Lucas Silva Okubo** 
 . Corinthiano 🖤🤍
+. FOCO NA FATEC
 . Calço 39/40, se você for me dar um tênis pega a dica
 
 Here something you dont need read:
@@ -18,7 +19,7 @@ Here something you dont need read:
 - 💵 Se você me fizer um pix de 10, eu te faço um de 5 logo em seguida
 - #GATOS
   
-  ## Se você estiver caído, não se levante, é mais provável você cair denovo do que ficar de pé! ##
+  ## Se você estiver caído, se levante, é mais provável você ficar de pé do que você cair denovo! ##
 
 
 ____________________________________________________________________________________________________________________________________________________
