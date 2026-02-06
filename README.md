@@ -1,16 +1,24 @@
-## Hi there 👋
+![MeowGIF](https://github.com/user-attachments/assets/fce9f34d-0a43-4ed6-bb3a-523482536333)______________________________________________________________________________________________________________________________________________________
+# Eyes on Me 👋
+## A mente vazia guia o corpo de uma pessoa cheia
 
-<!--
-**OkuboLucas/OkuboLucas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+**Lucas Silva Okubo** 
+. Corinthiano 🖤🤍
+. Calço 39/40, se você for me dar um tênis pega a dica
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Here something you dont need read:
+
+- 🌟 Aspirante à programador, estudo para me tornar um pelo menos.
+- 💭 Admirador do trabalho de progamadores e jogos, suas confecções internas.
+- ❤️ Fazer o que gosta por amor e fazer por necessidade são duas coisas BEM diferentes
+- 🎶 Trabalho sem música não existe!
+- 👌  Quase concentrado, nunca motivado, talvez experiente, tentando continuar mas nunca desistindo.
+
+[MeowGIF](https://github.com/user-attachments/assets/fce9f34d-0a43-4ed6-bb3a-523482536333)
+
+
+- #GATOS
+
+
+______________________________________________________________________________________________________________________________________________________
